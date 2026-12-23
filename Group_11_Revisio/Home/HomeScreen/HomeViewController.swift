@@ -496,7 +496,8 @@ class HomeViewController: UIViewController, UICollectionViewDataSource, UICollec
             case .uploadContent:
                 let size = NSCollectionLayoutSize(widthDimension: itemWidth, heightDimension: .estimated(156))
                 let item = NSCollectionLayoutItem(layoutSize: size)
-                let group = NSCollectionLayoutGroup.vertical(layoutSize: size, subitems: [item])
+                let group = NSCollectionLayoutGroup
+                    .vertical(layoutSize: size, subitems: [item])
                 let section = NSCollectionLayoutSection(group: group)
                 section.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: horizontalPadding, bottom: verticalSpacing, trailing: horizontalPadding)
                 return section
